@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3500&pause=900&color=2F9E44&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Brandon+Vela;MS+Computer+Science+%40+USC;Interested+in+AI+and+machine+learning" alt="Hi, I'm Brandon Vela. MS Computer Science at USC. Interested in AI and machine learning." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=900&color=2F9E44&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Brandon+Vela;MS+Computer+Science+%40+USC;Interested+in+AI+and+machine+learning" alt="Hi, I'm Brandon Vela. MS Computer Science at USC. Interested in AI and machine learning." />
 </p>
 
 <p align="center">
